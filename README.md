@@ -1,6 +1,58 @@
-# Getting Started with Create React App
+# React Debug Demo
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a sample React application designed for debugging practice using React Developer Tools. It contains intentional bugs that have been identified and fixed to demonstrate the debugging process.
+
+## Features
+
+- **User Profile Component**: Edit user information with local state management
+- **Counter Component**: Increment/decrement counter with history tracking
+- **Todo List**: Add and toggle todo items with progress tracking
+- **Multiple State Management**: Demonstrates state flow between components
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- React Developer Tools browser extension (recommended)
+
+### Installation
+```bash
+git clone <repository-url>
+cd react-debug-demo
+npm install
+```
+
+### Running the Application
+```bash
+npm start
+```
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+## Debugging Guide
+
+### 1. Install React Developer Tools
+- **Chrome**: [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
+- **Firefox**: [React Developer Tools](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
+- **Edge**: Available in Microsoft Edge Add-ons
+
+### 2. Open Developer Tools
+1. Press F12 to open browser developer tools
+2. Look for the "⚛️ Components" and "⚛️ Profiler" tabs
+3. If not visible, try refreshing the page
+
+### 3. Debugging Features
+- **Component Tree**: Inspect React component hierarchy
+- **Props & State**: Monitor component props and state in real-time
+- **Performance Profiler**: Analyze component render performance
+- **Console Logging**: Track state changes and effect executions
+
+## Bugs Fixed in This Demo
+
+1. **useEffect Dependency Issues**: Fixed missing dependencies causing stale closures
+2. **State Update Problems**: Resolved functional update issues in state setters
+3. **Prop Passing Errors**: Corrected incorrect property references
+4. **Performance Issues**: Eliminated unnecessary re-renders
 
 ## Available Scripts
 
